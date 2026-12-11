@@ -1,1 +1,41 @@
-# summerheat-summerolympics
+# **Urban Heat Analysis Surrounding Olympics 2028 Facilities**
+<img width="1920" height="665" alt="Election Statement Banner-01 png" src="https://github.com/user-attachments/assets/f7b7a9d4-e18b-4fa4-822c-545b276f14ec" />
+
+Source:[[City of Los Angeles](https://mayor.lacity.gov/news/extreme-heat-warning-extended-through-sunday-mayor-bass-highlights-city-resources-actions-0)] 
+
+#### Author: 
+Karla Ramos [[GitHub Profile](https://github.com/Karlavramos)]
+
+## General Summary
+As Los Angeles prepares to host the 2028 Summer Olympics, extreme summer heat is a main concern for the health and safety of athletes, workers, and spectators. This analysis uses Landsat surface temperature data to compare the average temperatures at LA28 facilities with the average temperature across the Los Angeles urban area. The goal is to identify which Olympic venues are in relatively hotter locations and assess potential heat exposure across the LA region.
+
+## Repository Contents
+
+```{r}
+LA-urban-heat-analysis
+│--  README.md
+│--  urban_heat_LA28.ipynb
+│--  .gitignore
+```
+
+## Data
+
+**Landsat Collection 2 Level-2 Surface Temperature Data** from the Microsoft Planetary Computer were used to measure land surface temperatures across the Los Angeles urban area. This is downloaded through a link from the Microsoft Planetary Computer website: https://planetarycomputer.microsoft.com/api/stac/v1.
+
+**The Los Angeles urban area boundary** from the 2026 U.S. Census TIGER/Line shapefiles was used to define the study area and calculate the average urban surface temperature. This is downloaded from the 2026 urban areas TIGER shapefiles (https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.2026.html#form-dropdown-790442341).
+
+**LA28 facility location data** containing 19 permanent Olympic venues were used to identify facility locations and create 500-meter buffers for temperature comparisons. This was downloaded through a google drive provided by the UCSB EDS 220 course: la28-facilities.csv.
+  
+
+## References
+U.S. Geological Survey, "Landsat Collection 2 Level-2," Microsoft Planetary Computer. 2026. doi: 10.5066/P9OGBGM6. Available: https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2. [Accessed: Nov. 24, 2026]
+
+U.S. Census Bureau, "TIGER/Line Shapefiles: 2020 Census Urban Areas (2026)." U.S. Census Bureau, 2026. Available: https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.2026.html. [Accessed: Nov. 24, 2026]
+
+LA28, "Venues," LA28. 2026. Available: https://la28.org/en/games-plan/venues.html. [Accessed: Nov. 24, 2026]
+
+Wikipedia contributors, "Venues of the 2028 Summer Olympics and Paralympics," Wikipedia. 2026. Available: https://en.wikipedia.org/wiki/Venues_of_the_2028_Summer_Olympics_and_Paralympics. [Accessed: Nov. 24, 2026]
+
+## Acknowledgments
+
+This analysis was completed as part of [EDS 220: Working with Environmental Datasets]([https://eds-223-geospatial.github.io/](https://meds-eds-220.github.io/MEDS-eds-220-course/)), Master of Environmental Data Science, UC Santa Barbara.
